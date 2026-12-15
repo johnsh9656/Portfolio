@@ -17,7 +17,7 @@ const About = () => {
   const about = <>
     <p className='mb-2'>I'm a fourth year Software Engineering student at McMaster University, with experience in software development, cybersecurity, and more. I started with game development and have since worked across full-stack web development, databases, machine learning, cybersecurity, and robotics through academic, personal, and team-based projects.</p>
     <p className='mb-2'>Outside of tech, I spend my time reading, making music, practicing the piano, guitar, and drums, fencing, and learning new languages (currently Spanish and Swedish). I’m always looking for opportunities to push my skills further or pick up new ones.</p>
-    <p className=''>I’m currently looking for a 4-12+ month co-op position starting in Winter 2027.</p>
+    <p className=''>I’m currently looking for a 4-12+ month co-op position starting in Summer 2027.</p>
   </>
 
 

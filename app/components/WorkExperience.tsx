@@ -9,6 +9,18 @@ const WorkExperience = () => {
     </h1>
     <div className='flex flex-col justify-center gap-2'>
       <WorkRow
+        title="Intern, AI Program"
+        employer="Mackenzie Investments (IGM Financial)"
+        description={[
+          "Incoming intern in the AI program",
+          "Marketing, Client Experience and SRI Department",
+          "...",
+          "...",
+        ]}
+        timeline="January - April 2027"
+        imageUrl="/images/mackenzie.png"
+      />
+      <WorkRow
         title="Cybersecurity Intern"
         employer="FloSports"
         description={[
@@ -20,7 +32,7 @@ const WorkExperience = () => {
         buttonText="FloSports.tv dashboard"
         imageUrl="/images/flosports.png"
         link="https://www.flosports.tv/"
-        timeline="July 2026 - Ongoing"
+        timeline="July - October 2026"
         extraLink=''
         extraLinkText=''
       />

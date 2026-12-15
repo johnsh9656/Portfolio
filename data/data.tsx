@@ -17,7 +17,7 @@ export const projectsData = [
     links: [
       {title: 'GitHub', url: 'https://github.com/DSC-McMaster-U/signal-looper', color: 'thunder'},
     ],
-    techStack: ['react', 'rust', 'tuari'],
+    techStack: ['react', 'rust', 'tauri', 'typescript', 'npm'],
     content: () => {
       return (
         <p>
